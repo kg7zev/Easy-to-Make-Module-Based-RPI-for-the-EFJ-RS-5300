@@ -1,4 +1,4 @@
-![Image of Project](ProjectIMG2.jpg)
+![Image of Project](ProjectIMG2.JPG)
 
 ## A module based RPI for the EFJ RS-5300. This design really cuts down on the amount of components and relies on readily available modules.
 This RPI uses a **MAX485 TTL to RS-485 Interface Module** and a **MAX3232 TTL to RS-232 Interface Module** with just a few other components for direction control circuitry on a module you make.
