@@ -3,7 +3,7 @@
 ## A module based RPI for the EFJ RS-5300. This design really cuts down on the amount of components and relies on readily available modules.
 This RPI uses a **MAX485 TTL to RS-485 Interface Module** and a **MAX3232 TTL to RS-232 Interface Module** with just a few other components for direction control circuitry on a module you make.
 
-This is intended to work in place of a EF Johnson 023-5300-000 and 023-5300-001 Remote Programming Interface / RPI
+This is intended to work in place of a EF Johnson 023-5300-000 Remote Programming Interface / RPI
 
 ## In future revisions I have plans to diverge my RPI into two different types:
 Type 1: Current RPI with diagnostic LEDs.
