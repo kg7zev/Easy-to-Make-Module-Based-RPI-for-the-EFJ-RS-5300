@@ -20,3 +20,9 @@ Tags:
 EFJ RS-5300 5300 
 Ham Radio P25 FDMA
 rs232 to rs485 with direction control
+
+Designed by Josiah Volkmann - KG7ZEV   kg7zev@gmail.com
+Copyright © 2026 Josiah Volkmann
+This source describes Open Hardware and is licensed under the CERN-OHL-P v2 
+You may redistribute and modify this documentation and make products using it under the terms of the CERN-OHL-P v2 (https:/cern.ch/cern-ohl). This documentation is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR PURPOSE. Please see the CERN-OHL-P v2 for applicable conditions 
+
