@@ -6,7 +6,7 @@ This RPI uses a **MAX485 TTL to RS-485 Interface Module** and a **MAX3232 TTL to
 This is intended to work in place of a EF Johnson 023-5300-000 Remote Programming Interface / RPI. The circuitry should allow use with PC Tune when using a hardware serial port. Disclaimer: I have not tried using a USB to serial converter and I haven't used this with PC Tune but I see no reason PC Tune shouldn't work with a hardware serial port.
 ## Brief release notes to help you select a version, please see Change Log.txt for in depth notes.
 ### Released Version 2:
-Version 2 is a working RPI with the omission of an audio out jack that is not needed for regular programming.
+Version 2 is a working tested RPI with the omission of an audio out jack that is not needed for regular programming. When testing Rev. 1 for correct voltages at the rs485 and radio side busy circuitry I found a need for revision 2 as a precaution since I know RF interference and long cables can affect the communication with the radio.
 
 ### Unreleased Version 3:
 Version 3 has been designed and thoroughly tested with a radio. I am just waiting on components to arrive so I can test it thoroughly in the preferred configuration and components before publishing. It will be released with two types:
