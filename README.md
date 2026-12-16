@@ -19,7 +19,7 @@ Revision 3 has been designed and thoroughly tested with a radio. I am just waiti
 <br>
 <br>
 
-Feel free to email me at kg7zev@gmail.com with any questions and please let me know if this worked for you and for what model Eg: **Model# 242-5317-271ABAC4 Firmware 4.8.7**.
+Feel free to email me at kg7zev@gmail.com with any questions and please let me know if this worked for you and for what model and S/N Eg: **Model# 242-5317-201ABAB4 - Firmware 4.8.7 - S/N 5317G2205T**.
 _____________________________________________________________
 
 Tags:
