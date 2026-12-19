@@ -17,9 +17,32 @@ Revision 3 has been designed and thoroughly tested with a radio. I am just waiti
 
 <br>
 <br>
+
+## Custom - Professionally Made Boards: (PCB layout and daughterboard design are separate from CERN-OHL-P v2 licensing)
+You can totally use the hyperlinked shopping list in the open hardware documentation along with other parts of the documentation to make your own. However, I imagine some people would rather buy a custom unpopulated PCB with components/modules or a populated board with a cable.
+### Rev. 3 RPI
+ - I will be offering a **USA made** PCB once the layout is satisfactory. (It's pretty close!) It is based on the Type 2 Schematic and still utilizes the same parts list and Proto Supplies modules. It is just a modifiable and expandable replacement for a perf-board. I will be offering it as a DIY kit without cable and as a populated board with cable.
+### Optional Daughterboard 
+ - Later, I will also be offering a finished/populated combined USB and Db9 Serial to TTL plug-in daughterboard if you choose to later upgrade your homemade RPI or my custom PCB. It utilizes the existing unpopulated header pin locations on the PCB I designed. It is switchable between USB-C and Db9 Serial communication. The goal is to have something with known USB compatibility that also has Db9 RS-232 Serial; avoiding any issues with incompatible USB to Serial adapters. Some commercially made USB to Serial Adapters are reported to work with the OEM RPI and some aren't. Some utilize the CBUS pins of the FT232RNL chip for CTS/RTS instead of the CTS/RTS pins which is important for this application. The USB/Db9 serial daughterboard is new territory for me by using SMD components and it is mainly a just for fun thing I am doing that can be repurposed for other projects. I may even eventually incorporate it, or part of it into other projects of mine. 
+   **Features**
+ - Selectable USB-C or Db9 RS-232 communication 
+ - Individually switchable TX, RX, CTS and RTS signals between USB-C and Db9 Serial.
+ - USB-C supplied power in either configuration
+ - Legitimate FTDI FT232RNL
+ - MAX3232 RS-232 transceiver
+ - Separate TX and RX activity LEDs for each interface
+ - USB data line ESD protection - TVS Diode
+ - Test points and spare VCC/GND header pins
+ - You could potentially monitor/snoop on TTL serial communication with one interface while communicating with the other.
+
+   **The daughterboard is not required to build your own RPI and is a separate proprietary design. Since it is a separate project, I will be keeping the design separate but will make it available to those who would like one. If anyone?**
+
+
+<br>
+<br>
 <br>
 
-Feel free to email me at kg7zev@gmail.com with any questions and please let me know if this worked for you and for what model and S/N Eg: **Model# 242-5317-201ABAB4 - Firmware 4.8.7 - S/N 5317G2205T**.
+This project has been two months in the making. My goal is to offer a modular, repairable, configurable, modifiable, expandable, end user friendly niche project. Feel free to email me at kg7zev@gmail.com with any questions and please let me know if this worked for you and for what model and S/N Eg: **Model# 242-5317-201ABAB4 - Firmware 4.8.7 - S/N 5317G2205T**.
 _____________________________________________________________
 
 Tags:
